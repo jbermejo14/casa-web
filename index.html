@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LA VIRGEN 11 · Almudévar — Memoria de Rehabilitación</title>
+  <meta
+    name="description"
+    content="Dossier de obra y evolución de la rehabilitación integral de la vivienda en Calle La Virgen, 11, Almudévar (Huesca)."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navegación superior estilo promotor -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">LV11</span>
+        <span class="brand-text">
+          <strong>LA VIRGEN 11</strong>
+          <small>Almudévar · Huesca</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#dossier">Dossier</a>
+        <a href="#cronologia">Cronología</a>
+        <a href="#galeria">Galería</a>
+        <a href="#hoja-ruta">Hoja de Ruta</a>
+      </nav>
+
+      <div class="header-badge">
+        <span class="status-dot"></span>
+        <span>En Ejecución · Dic 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero arquitectónico -->
+    <section class="hero">
+      <div class="hero-media">
+        <img
+          src="assets/images/octubre/04-galeria-piedra-limpia.jpg"
+          alt="Galería de piedra vista y bovedilla cerámica en Calle La Virgen 11, Almudévar"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-kicker">PROMOCIÓN PRIVADA · EXPEDIENTE DE REHABILITACIÓN</div>
+        <h1>Calle La Virgen, 11</h1>
+        <p class="hero-subtitle">
+          Recuperación de vivienda tradicional en Almudévar. Piedra original, viguería vista e instalaciones de nueva generación.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#cronologia" class="btn btn-primary">Ver avance de Diciembre</a>
+          <a href="#galeria" class="btn btn-ghost">Explorar galería (42)</a>
+        </div>
+      </div>
+
+      <!-- Barra de especificaciones técnicas -->
+      <div class="specs-bar">
+        <div class="container specs-grid">
+          <div class="spec-item">
+            <span class="spec-label">Ubicación</span>
+            <strong class="spec-value">Calle La Virgen 11, Almudévar</strong>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Fecha de Adquisición</span>
+            <strong class="spec-value">2 de Octubre de 2026</strong>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Fase Documentada</span>
+            <strong class="spec-value">Mes 03 · Diciembre 2026</strong>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Actuaciones</span>
+            <strong class="spec-value">Sótano · Escalera Garaje · Hormigonera</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dossier Ejecutivo / La Compra -->
+    <section class="section dossier-section" id="dossier">
+      <div class="container dossier-grid">
+        <div class="dossier-media-card">
+          <img
+            src="assets/images/octubre/02-firma-compra.jpg"
+            alt="Firma de la compra de la casa el 2 de octubre de 2026"
+            loading="lazy"
+          />
+          <div class="media-caption-bar">
+            <span>02 · 10 · 2026</span>
+            <span>Firma de escrituras</span>
+          </div>
+        </div>
+
+        <div class="dossier-copy">
+          <span class="section-eyebrow">MEMORIA DEL PROYECTO</span>
+          <h2>De la firma del 2 de octubre al primer mes de transformación</h2>
+          <p class="lead">
+            Cada gran rehabilitación comienza con una decisión. El <strong>2 de octubre de 2026</strong> cerramos la adquisición de esta casa tradicional en el corazón de Almudévar con un objetivo claro: respetar su carácter en piedra y madera mientras actualizamos por completo su infraestructura.
+          </p>
+          <p>
+            Durante estas primeras semanas hemos sentado las bases de la obra: celebramos el arranque con una barbacoa en el patio, renovamos el corazón eléctrico de la vivienda, retiramos antiguos cañizos y falsos techos, y despejamos los espacios principales para dejar respirar la arquitectura original.
+          </p>
+
+          <div class="dossier-metrics">
+            <div class="metric-box">
+              <strong>12</strong>
+              <span>Hitos Documentados</span>
+            </div>
+            <div class="metric-box">
+              <strong>42</strong>
+              <span>Registros Fotográficos</span>
+            </div>
+            <div class="metric-box">
+              <strong>03</strong>
+              <span>Meses de Obra</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cronología de Obra -->
+    <section class="section timeline-section" id="cronologia">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">DIARIO DE OBRA</span>
+            <h2>Cronología de Actuaciones</h2>
+          </div>
+
+          <!-- Selector de meses dinámico -->
+          <div id="month-tabs" class="month-tabs" role="tablist" aria-label="Meses del proyecto"></div>
+        </div>
+
+        <div id="month-summary" class="month-summary-banner"></div>
+        <div id="chapters-container" class="chapters-list"></div>
+      </div>
+    </section>
+
+    <!-- Galería Filtrable -->
+    <section class="section gallery-section" id="galeria">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span id="gallery-eyebrow" class="section-eyebrow">ARCHIVO VISUAL · MES 02</span>
+            <h2 id="gallery-title">Galería de Noviembre 2026</h2>
+          </div>
+          <div id="gallery-filters" class="gallery-filters" role="group" aria-label="Filtrar fotografías por fase"></div>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- Hoja de Ruta -->
+    <section class="section roadmap-section" id="hoja-ruta">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">PLANIFICACIÓN</span>
+            <h2>Hoja de Ruta de la Promoción</h2>
+          </div>
+        </div>
+
+        <div class="roadmap-grid">
+          <article class="roadmap-card completed">
+            <div class="roadmap-status">Completado · Documentado</div>
+            <h3>Mes 01 · Octubre 2026</h3>
+            <p>Compra (02/10), barbacoa inaugural, nuevo cuadro eléctrico, retirada de cañizo y falso techo, y limpieza estructural.</p>
+          </article>
+
+          <article class="roadmap-card completed">
+            <div class="roadmap-status">Completado · Documentado</div>
+            <h3>Mes 02 · Noviembre 2026</h3>
+            <p>Nueva acometida de agua, retirada de falso techo de cañizo, apertura del hueco de escalera y retirada de escombros en furgoneta.</p>
+          </article>
+
+          <article class="roadmap-card completed">
+            <div class="roadmap-status">Completado · Documentado</div>
+            <h3>Mes 03 · Diciembre 2026</h3>
+            <p>Demolición del sótano, retirada de vigas del falso techo, mejora de la escalera provisional al garaje y compra de hormigonera.</p>
+          </article>
+
+          <article class="roadmap-card next">
+            <div class="roadmap-status">Siguiente entrega</div>
+            <h3>Mes 04 · Enero 2027</h3>
+            <p>Espacio reservado para la próxima tanda de fotografías y avances de albañilería en Calle La Virgen 11.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>LA VIRGEN 11 · ALMUDÉVAR</strong>
+        <p>Dossier privado de seguimiento de obra · Adquisición 2 de octubre de 2026</p>
+      </div>
+      <a href="#top" class="back-to-top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visor de fotografías">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar visor">&times;</button>
+    <button class="lightbox-nav prev" id="lightbox-prev" aria-label="Fotografía anterior">&#8592;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption">
+        <span id="lightbox-tag" class="lightbox-tag"></span>
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-desc"></p>
+        <span id="lightbox-counter" class="lightbox-counter"></span>
+      </div>
+    </div>
+    <button class="lightbox-nav next" id="lightbox-next" aria-label="Siguiente fotografía">&#8594;</button>
+  </div>
+
+  <script src="data/projectData.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

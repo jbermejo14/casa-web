@@ -1,0 +1,420 @@
+window.PROJECT_INFO = {
+  name: "LA VIRGEN 11",
+  address: "Calle La Virgen, 11",
+  locality: "Almudévar, Huesca",
+  purchaseDate: "2 de octubre de 2026",
+  purchaseDateShort: "02 · 10 · 2026",
+  subtitle: "Proyecto de Rehabilitación Integral · Vivienda Tradicional",
+  currentPhase: "Mes 03 · Diciembre 2026"
+};
+
+window.MONTHS_DATA = [
+  {
+    id: "octubre-2026",
+    label: "Octubre 2026",
+    status: "Completado · Mes 01",
+    summary:
+      "Primer mes tras la adquisición: firma de escrituras el 2 de octubre, primera barbacoa en el patio, renovación del cuadro eléctrico y trabajos intensivos de demolición de cañizo, falso techo y limpieza general.",
+    categories: [
+      { id: "all", label: "Todas" },
+      { id: "inicio", label: "Firma e Inicio" },
+      { id: "barbacoa", label: "Barbacoa" },
+      { id: "electricidad", label: "Electricidad" },
+      { id: "demolicion", label: "Demolición" },
+      { id: "limpieza", label: "Limpieza y Patio" }
+    ],
+    chapters: [
+      {
+        id: "adquisicion",
+        tag: "02 Oct 2026 · Hito 01",
+        title: "Adquisición y Toma de Posesión",
+        description:
+          "El 2 de octubre de 2026 se formaliza la compra de la vivienda en Calle La Virgen, 11. Con las llaves en la mano, realizamos la primera inspección de la estructura tradicional, el patio de piedra y los espacios interiores antes de iniciar la transformación.",
+        photos: [
+          {
+            src: "assets/images/octubre/02-firma-compra.jpg",
+            title: "Firma de la compraventa",
+            caption: "2 de octubre de 2026 · Formalización de la compra de la casa de Almudévar.",
+            category: "inicio"
+          },
+          {
+            src: "assets/images/octubre/01-patio-estado-inicial.jpg",
+            title: "Estado inicial del patio y acceso",
+            caption: "Muros de piedra originales, escalera exterior y zona cubierta previa al despeje.",
+            category: "inicio"
+          },
+          {
+            src: "assets/images/octubre/03-inspeccion-vigas-canizo.jpg",
+            title: "Primera inspección interior",
+            caption: "Vigas de madera vistas bajo el cañizo tradicional y primeras rozas eléctricas.",
+            category: "inicio"
+          }
+        ]
+      },
+      {
+        id: "barbacoa",
+        tag: "Inicio de Obra · Hito 02",
+        title: "Primera Barbacoa en el Patio",
+        description:
+          "Antes de levantar el polvo de la reforma, estrenamos el patio de piedra encendiendo las brasas. Un momento para celebrar el comienzo del proyecto en familia y planificar las primeras actuaciones.",
+        photos: [
+          {
+            src: "assets/images/octubre/06-barbacoa-brasas.jpg",
+            title: "Encendiendo las brasas",
+            caption: "Estrenando el patio de Calle La Virgen 11 con la primera lumbre.",
+            category: "barbacoa"
+          },
+          {
+            src: "assets/images/octubre/05-barbacoa-patio.jpg",
+            title: "Barbacoa inaugural",
+            caption: "Jornada de convivencia en el patio exterior entre muros de piedra.",
+            category: "barbacoa"
+          }
+        ]
+      },
+      {
+        id: "electricidad",
+        tag: "Instalaciones · Hito 03",
+        title: "Renovación de la Instalación Eléctrica",
+        description:
+          "Arrancamos por la infraestructura clave de la vivienda: trazado de nuevo cableado, sustitución completa de protecciones y montaje del nuevo cuadro eléctrico con módulo inteligente Wi-Fi integrado.",
+        photos: [
+          {
+            src: "assets/images/octubre/07-electricidad-cableado.jpg",
+            title: "Tendido y caja de registro",
+            caption: "Canalización y conexión de líneas principales bajo vigas de madera.",
+            category: "electricidad"
+          },
+          {
+            src: "assets/images/octubre/08-electricidad-cuadro-proceso.jpg",
+            title: "Montaje del cuadro eléctrico",
+            caption: "Peinado de conductores y distribución de circuitos en la caja general.",
+            category: "electricidad"
+          },
+          {
+            src: "assets/images/octubre/12-cuadro-electrico-abierto.jpg",
+            title: "Protecciones y módulo inteligente",
+            caption: "Detalle del cuadro abierto con IGA, diferencial, magnetotérmicos y módulo Wi-Fi.",
+            category: "electricidad"
+          },
+          {
+            src: "assets/images/octubre/13-cuadro-electrico-terminado.jpg",
+            title: "Cuadro eléctrico cerrado",
+            caption: "Acabado final del cuadro general con su carátula instalada.",
+            category: "electricidad"
+          }
+        ]
+      },
+      {
+        id: "demolicion",
+        tag: "Estructura · Hito 04",
+        title: "Demolición de Cañizo y Falso Techo",
+        description:
+          "Retiramos los antiguos falsos techos de yeso, el cañizo deteriorado y los frisos de madera en las estancias superiores para sanear la cubierta y dejar al descubierto la viguería original.",
+        photos: [
+          {
+            src: "assets/images/octubre/09-demolicion-falso-techo-canizo.jpg",
+            title: "Picado de falso techo y cañizo",
+            caption: "Eliminación del revestimiento antiguo descubriendo las vigas y el cañizo.",
+            category: "demolicion"
+          },
+          {
+            src: "assets/images/octubre/11-retirada-friso-techo.jpg",
+            title: "Retirada de friso y rastreles",
+            caption: "Desmontaje de paneles y listones en la estancia superior para saneamiento.",
+            category: "demolicion"
+          }
+        ]
+      },
+      {
+        id: "limpieza",
+        tag: "Puesta a Punto · Hito 05",
+        title: "Limpieza General y Despeje de la Casa",
+        description:
+          "Tras las primeras demoliciones, vaciamos escombros y limpiamos a fondo la galería superior de piedra vista y el patio de acceso, revelando la amplitud real y la luz natural de la vivienda.",
+        photos: [
+          {
+            src: "assets/images/octubre/04-galeria-piedra-limpia.jpg",
+            title: "Galería de piedra despejada",
+            caption: "Muros de mampostería vistos, suelo limpio y techo de bovedilla cerámica.",
+            category: "limpieza"
+          },
+          {
+            src: "assets/images/octubre/10-patio-y-galeria-despejada.jpg",
+            title: "Patio y galería iluminados",
+            caption: "Vista desde la escalera exterior tras la retirada de lonas y limpieza general.",
+            category: "limpieza"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    id: "noviembre-2026",
+    label: "Noviembre 2026",
+    status: "Completado · Mes 02",
+    summary:
+      "Segundo mes de obra centrado en infraestructuras y estructura: sustitución completa de la acometida de agua desde la calle, continuación de la retirada del falso techo de cañizo, apertura del hueco para la nueva escalera y retirada de escombros en furgoneta.",
+    categories: [
+      { id: "all", label: "Todas" },
+      { id: "agua", label: "Acometida de Agua" },
+      { id: "canizo", label: "Cañizo y Techo" },
+      { id: "escalera", label: "Hueco Escalera" },
+      { id: "escombros", label: "Desescombro" }
+    ],
+    chapters: [
+      {
+        id: "acometida-agua",
+        tag: "Fontanería · Hito 01",
+        title: "Nueva Acometida de Agua",
+        description:
+          "Abrimos zanja en el acceso principal de Calle La Virgen 11 para retirar la antigua tubería de suministro y ejecutar la nueva acometida de agua con tubo corrugado de protección y nueva llave de paso en arqueta.",
+        photos: [
+          {
+            src: "assets/images/noviembre/01-fachada-zanja-acometida.jpg",
+            title: "Fachada y zanja de acometida",
+            caption: "Apertura en la entrada principal (11 BS) para conectar la red general.",
+            category: "agua"
+          },
+          {
+            src: "assets/images/noviembre/02-acometida-agua-vieja.jpg",
+            title: "Retirada de la acometida vieja",
+            caption: "Estado de la arqueta y tubería antigua antes de su sustitución.",
+            category: "agua"
+          },
+          {
+            src: "assets/images/noviembre/03-acometida-agua-nueva.jpg",
+            title: "Nueva acometida instalada",
+            caption: "Tubo corrugado rojo y nueva conexión en arqueta listos para el suministro.",
+            category: "agua"
+          }
+        ]
+      },
+      {
+        id: "canizo-noviembre",
+        tag: "Estructura · Hito 02",
+        title: "Continuación: Retirada de Cañizo y Falso Techo",
+        description:
+          "Proseguimos con el saneamiento completo de los techos de la planta superior, picando el yeso y retirando el cañizo antiguo hasta dejar las vigas de madera totalmente limpias y despejadas.",
+        photos: [
+          {
+            src: "assets/images/noviembre/04-demolicion-canizo-escombros.jpg",
+            title: "Demolición en la estancia superior",
+            caption: "Avance de la retirada de cañizo y yeso dejando la viguería al aire.",
+            category: "canizo"
+          },
+          {
+            src: "assets/images/noviembre/05-avance-retirada-canizo.jpg",
+            title: "Avance de picado de techo",
+            caption: "Progreso continuo sobre la superficie completa de la habitación.",
+            category: "canizo"
+          },
+          {
+            src: "assets/images/noviembre/06-retirada-techo-altura.jpg",
+            title: "Trabajos en altura",
+            caption: "Retirada manual del falso techo con protección y escalera.",
+            category: "canizo"
+          },
+          {
+            src: "assets/images/noviembre/07-descubriendo-vigueria.jpg",
+            title: "Descubriendo las vigas originales",
+            caption: "Limpieza de restos alrededor de las vigas de madera tradicionales.",
+            category: "canizo"
+          },
+          {
+            src: "assets/images/noviembre/08-estancia-despejada-vigas.jpg",
+            title: "Estancia despejada y barrida",
+            caption: "Habitación limpia con viguería vista y restos apilados para retirar.",
+            category: "canizo"
+          }
+        ]
+      },
+      {
+        id: "hueco-escalera",
+        tag: "Forjado · Hito 03",
+        title: "Apertura del Hueco para la Escalera",
+        description:
+          "Replanteamos la nueva comunicación vertical en la galería superior y, con martillo demoledor eléctrico, picamos el forjado de bovedilla cerámica entre viguetas para abrir el hueco de la escalera.",
+        photos: [
+          {
+            src: "assets/images/noviembre/09-replanteo-hueco-escalera.jpg",
+            title: "Replanteo en la galería",
+            caption: "Marcado y trabajo con focos en el suelo de la galería de piedra.",
+            category: "escalera"
+          },
+          {
+            src: "assets/images/noviembre/13-picado-hueco-escalera.jpg",
+            title: "Picado con martillo demoledor",
+            caption: "Demolición controlada del pavimento y capa de compresión.",
+            category: "escalera"
+          },
+          {
+            src: "assets/images/noviembre/11-martillo-demoledor.jpg",
+            title: "Maquinaria de demolición",
+            caption: "Martillo demoledor y primeros escombros del hueco de escalera.",
+            category: "escalera"
+          },
+          {
+            src: "assets/images/noviembre/10-apertura-forjado-inferior.jpg",
+            title: "Vista inferior del forjado",
+            caption: "Inicio de la perforación de la bovedilla cerámica desde el patio.",
+            category: "escalera"
+          },
+          {
+            src: "assets/images/noviembre/12-detalle-hueco-bovedilla.jpg",
+            title: "Detalle entre viguetas",
+            caption: "Apertura limpia respetando las viguetas estructurales del forjado.",
+            category: "escalera"
+          },
+          {
+            src: "assets/images/noviembre/16-estructura-escalera-provisional.jpg",
+            title: "Hueco abierto y escalera provisional",
+            caption: "Comprobando el paso abierto en el forjado con la estructura provisional de madera.",
+            category: "escalera"
+          }
+        ]
+      },
+      {
+        id: "desescombro-furgoneta",
+        tag: "Logística · Hito 04",
+        title: "Desescombro y Retirada en Furgoneta",
+        description:
+          "Además de los techos y el hueco de escalera, levantamos antiguos pavimentos y ensacamos todo el escombro y la basura acumulada para transportarlos en la furgoneta hasta punto autorizado.",
+        photos: [
+          {
+            src: "assets/images/noviembre/14-levantado-suelo-desescombro.jpg",
+            title: "Levantado de suelo antiguo",
+            caption: "Picado de baldosas y limpieza de la zona previa de baño.",
+            category: "escombros"
+          },
+          {
+            src: "assets/images/noviembre/15-furgoneta-sacos-escombro.jpg",
+            title: "Furgoneta cargada de sacos",
+            caption: "Sacos de escombro y basura listos para su retirada en furgoneta.",
+            category: "escombros"
+          },
+          {
+            src: "assets/images/noviembre/17-furgoneta-noche-lluvia.jpg",
+            title: "Carga nocturna bajo la lluvia",
+            caption: "Furgoneta en la calle por la noche para evacuar escombros y restos.",
+            category: "escombros"
+          },
+          {
+            src: "assets/images/noviembre/18-sacos-maderas-friso.jpg",
+            title: "Sacos de maderas y tableros",
+            caption: "Restos de antiguos frisos, muebles y tableros clasificados en sacos.",
+            category: "escombros"
+          },
+          {
+            src: "assets/images/noviembre/19-furgoneta-cargada-enseres.jpg",
+            title: "Furgoneta llena de enseres",
+            caption: "Retirada de somier, cartones y restos acumulados en el interior de la vivienda.",
+            category: "escombros"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    id: "diciembre-2026",
+    label: "Diciembre 2026",
+    status: "Completado · Mes 03",
+    summary:
+      "Tercer mes de rehabilitación con actuaciones clave en la estructura: demolición de la planta del sótano y retirada de vigas del falso techo, mejora de la escalera provisional para acceder cómodamente al garaje e incorporación de hormigonera propia.",
+    categories: [
+      { id: "all", label: "Todas" },
+      { id: "sotano", label: "Sótano y Vigas" },
+      { id: "escalera-garaje", label: "Escalera Garaje" },
+      { id: "hormigonera", label: "Hormigonera" }
+    ],
+    chapters: [
+      {
+        id: "sotano-techo",
+        tag: "Estructura · Hito 01",
+        title: "Demolición del Sótano y Retirada de Vigas del Falso Techo",
+        description:
+          "Intervenimos en la planta del sótano demoliendo el antiguo forjado y retirando las vigas y restos del falso techo, dejando al descubierto la viguería estructural limpia entre los muros de piedra originales.",
+        photos: [
+          {
+            src: "assets/images/diciembre/01-sotano-forjado-vigas.jpg",
+            title: "Apertura sobre el sótano",
+            caption: "Forjado demolido entre muros de piedra dejando vistas las vigas principales.",
+            category: "sotano"
+          },
+          {
+            src: "assets/images/diciembre/02-equipo-sobre-vigas.jpg",
+            title: "Equipo sobre la viguería",
+            caption: "Comprobando el resultado tras la demolición del suelo del sótano.",
+            category: "sotano"
+          },
+          {
+            src: "assets/images/diciembre/03-demolicion-planta-inferior.jpg",
+            title: "Demolición en planta inferior",
+            caption: "Saneamiento y picado de revestimientos y pavimentos en la zona baja.",
+            category: "sotano"
+          },
+          {
+            src: "assets/images/diciembre/04-retirada-falso-techo-vigas.jpg",
+            title: "Retirada de vigas del falso techo",
+            caption: "Desmontaje de listones y vigas auxiliares bajo la cubierta.",
+            category: "sotano"
+          },
+          {
+            src: "assets/images/diciembre/05-trabajos-vigueria-cuadro-obra.jpg",
+            title: "Trabajos sobre vigas y cuadro de obra",
+            caption: "Saneado de apoyos con iluminación provisional y cuadro de obra.",
+            category: "sotano"
+          },
+          {
+            src: "assets/images/diciembre/06-avance-apertura-sotano.jpg",
+            title: "Avance estructural completado",
+            caption: "Tramo completo del sótano despejado y listo para la siguiente fase.",
+            category: "sotano"
+          },
+          {
+            src: "assets/images/diciembre/07-vista-inferior-vigas-limpias.jpg",
+            title: "Vigas limpias desde abajo",
+            caption: "Vista inferior de la viguería de madera ya despejada bajo la bovedilla.",
+            category: "sotano"
+          }
+        ]
+      },
+      {
+        id: "escalera-garaje",
+        tag: "Accesos · Hito 02",
+        title: "Mejora de la Escalera Provisional al Garaje",
+        description:
+          "Reforzamos y ampliamos la escalera provisional de madera con peldaños más anchos y estables para facilitar el acceso seguro entre plantas y hacia el garaje durante la obra.",
+        photos: [
+          {
+            src: "assets/images/diciembre/08-escalera-provisional-peldanos.jpg",
+            title: "Peldaños reforzados",
+            caption: "Nuevos peldaños anchos de madera para subir materiales con seguridad.",
+            category: "escalera-garaje"
+          },
+          {
+            src: "assets/images/diciembre/09-escalera-provisional-garaje.jpg",
+            title: "Acceso provisional al garaje",
+            caption: "Vista lateral de la escalera provisional instalada en el hueco del forjado.",
+            category: "escalera-garaje"
+          }
+        ]
+      },
+      {
+        id: "hormigonera",
+        tag: "Equipamiento · Hito 03",
+        title: "Compra de Hormigonera Propia",
+        description:
+          "Incorporamos nuestra propia hormigonera eléctrica en el garaje para afrontar con autonomía las próximas soleras, morteros y trabajos de albañilería.",
+        photos: [
+          {
+            src: "assets/images/diciembre/10-nueva-hormigonera.jpg",
+            title: "Estrenando la hormigonera",
+            caption: "Nueva hormigonera lista en el garaje junto al cemento para las próximas fases.",
+            category: "hormigonera"
+          }
+        ]
+      }
+    ]
+  }
+];
