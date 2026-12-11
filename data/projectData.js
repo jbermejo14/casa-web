@@ -192,7 +192,8 @@ window.MONTHS_DATA = [
       { id: "agua", label: "Acometida de Agua" },
       { id: "canizo", label: "Cañizo y Techo" },
       { id: "escalera", label: "Hueco Escalera" },
-      { id: "escombros", label: "Desescombro" }
+      { id: "escombros", label: "Desescombro" },
+      { id: "demolicion-patio", label: "Patio y Sótano" }
     ],
     chapters: [
       {
@@ -342,6 +343,21 @@ window.MONTHS_DATA = [
             title: "Furgoneta llena de enseres",
             caption: "Retirada de somier, cartones y restos acumulados en el interior de la vivienda.",
             category: "escombros"
+          }
+        ]
+      },
+      {
+        id: "demolicion-patio-sotano",
+        tag: "Estructura · Hito 05",
+        title: "Demolición de Pared del Patio y Sótano",
+        description:
+          "Derribamos el tabique de ladrillo que separaba la zona del patio del acceso al sótano, apuntalando el dintel para ganar amplitud y paso directo entre ambos espacios.",
+        photos: [
+          {
+            src: "assets/images/noviembre/20-demolicion-pared-patio-sotano.jpg",
+            title: "Derribo de pared entre patio y sótano",
+            caption: "Pared de ladrillo demolida con puntal de apoyo bajo la viga e iluminación provisional.",
+            category: "demolicion-patio"
           }
         ]
       }
