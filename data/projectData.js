@@ -369,6 +369,12 @@ window.MONTHS_DATA = [
           "Intervenimos en la planta del sótano demoliendo el antiguo forjado y retirando las vigas y restos del falso techo, dejando al descubierto la viguería estructural limpia entre los muros de piedra originales.",
         photos: [
           {
+            src: "assets/images/diciembre/13-demolicion-forjado-sotano-martillo.jpg",
+            title: "Inicio del picado sobre el sótano",
+            caption: "Apertura del forjado con martillo demoledor sobre tablones de reparto.",
+            category: "sotano"
+          },
+          {
             src: "assets/images/diciembre/01-sotano-forjado-vigas.jpg",
             title: "Apertura sobre el sótano",
             caption: "Forjado demolido entre muros de piedra dejando vistas las vigas principales.",
