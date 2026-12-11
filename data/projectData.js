@@ -14,22 +14,21 @@ window.MONTHS_DATA = [
     label: "Octubre 2026",
     status: "Completado · Mes 01",
     summary:
-      "Primer mes tras la adquisición: firma de escrituras el 2 de octubre, primera barbacoa en el patio, renovación del cuadro eléctrico y trabajos intensivos de demolición de cañizo, falso techo y limpieza general.",
+      "Primer mes tras la adquisición: firma de escrituras el 2 de octubre, inspección y estado inicial con barbacoa inaugural en el patio, limpieza de escombros y basura, inicio de retirada del falso techo de cañizo y renovación del cuadro eléctrico.",
     categories: [
       { id: "all", label: "Todas" },
-      { id: "inicio", label: "Firma e Inicio" },
-      { id: "barbacoa", label: "Barbacoa" },
-      { id: "electricidad", label: "Electricidad" },
-      { id: "demolicion", label: "Demolición" },
-      { id: "limpieza", label: "Limpieza y Patio" }
+      { id: "inicio", label: "Firma, Inicio y Barbacoa" },
+      { id: "limpieza", label: "Escombros y Limpieza" },
+      { id: "demolicion", label: "Falso Techo y Cañizo" },
+      { id: "electricidad", label: "Electricidad" }
     ],
     chapters: [
       {
         id: "adquisicion",
         tag: "02 Oct 2026 · Hito 01",
-        title: "Adquisición y Toma de Posesión",
+        title: "Firma de la Casa, Inspección Inicial y Barbacoa Inaugural",
         description:
-          "El 2 de octubre de 2026 se formaliza la compra de la vivienda en Calle La Virgen, 11. Con las llaves en la mano, realizamos la primera inspección de la estructura tradicional, el patio de piedra y los espacios interiores antes de iniciar la transformación.",
+          "El 2 de octubre de 2026 formalizamos la compra de la vivienda en Calle La Virgen, 11. Realizamos la primera inspección del estado inicial de la fachada, el patio de piedra y la viguería, y celebramos el arranque del proyecto con la primera barbacoa en el patio.",
         photos: [
           {
             src: "assets/images/fachada-antes.jpg",
@@ -54,36 +53,105 @@ window.MONTHS_DATA = [
             title: "Primera inspección interior",
             caption: "Vigas de madera vistas bajo el cañizo tradicional y primeras rozas eléctricas.",
             category: "inicio"
-          }
-        ]
-      },
-      {
-        id: "barbacoa",
-        tag: "Inicio de Obra · Hito 02",
-        title: "Primera Barbacoa en el Patio",
-        description:
-          "Antes de levantar el polvo de la reforma, estrenamos el patio de piedra encendiendo las brasas. Un momento para celebrar el comienzo del proyecto en familia y planificar las primeras actuaciones.",
-        photos: [
+          },
           {
             src: "assets/images/octubre/06-barbacoa-brasas.jpg",
             title: "Encendiendo las brasas",
             caption: "Estrenando el patio de Calle La Virgen 11 con la primera lumbre.",
-            category: "barbacoa"
+            category: "inicio"
           },
           {
             src: "assets/images/octubre/05-barbacoa-patio.jpg",
             title: "Barbacoa inaugural",
             caption: "Jornada de convivencia en el patio exterior entre muros de piedra.",
-            category: "barbacoa"
+            category: "inicio"
+          }
+        ]
+      },
+      {
+        id: "limpieza",
+        tag: "Despeje · Hito 02",
+        title: "Limpieza de Escombros y Basura",
+        description:
+          "Comenzamos vaciando basura, enseres antiguos, tableros de friso y los primeros escombros acumulados, sacándolos en sacos y furgoneta hasta dejar despejados la galería de piedra y el patio.",
+        photos: [
+          {
+            src: "assets/images/octubre/15-sacos-tableros-friso.jpg",
+            title: "Sacos con tableros y frisos",
+            caption: "Clasificación en sacos de los antiguos paneles de madera desmontados.",
+            category: "limpieza"
+          },
+          {
+            src: "assets/images/octubre/18-pasillo-sacos-maderas.jpg",
+            title: "Pasillo de sacos de madera y restos",
+            caption: "Sacos alineados a lo largo del pasillo listos para su evacuación.",
+            category: "limpieza"
+          },
+          {
+            src: "assets/images/octubre/19-sacos-escombro-pasillo.jpg",
+            title: "Sacos de escombro hacia el patio",
+            caption: "Acumulación de sacos de escombro y aislantes junto a la salida al patio.",
+            category: "limpieza"
+          },
+          {
+            src: "assets/images/octubre/14-furgoneta-retirada-escombros.jpg",
+            title: "Furgoneta para retirada de escombros",
+            caption: "Furgoneta en el acceso exterior para transportar los primeros sacos de obra.",
+            category: "limpieza"
+          },
+          {
+            src: "assets/images/octubre/04-galeria-piedra-limpia.jpg",
+            title: "Galería de piedra despejada",
+            caption: "Muros de mampostería vistos, suelo limpio y techo de bovedilla cerámica.",
+            category: "limpieza"
+          },
+          {
+            src: "assets/images/octubre/10-patio-y-galeria-despejada.jpg",
+            title: "Patio y galería iluminados",
+            caption: "Vista desde la escalera exterior tras la retirada de lonas y limpieza general.",
+            category: "limpieza"
+          }
+        ]
+      },
+      {
+        id: "demolicion",
+        tag: "Estructura · Hito 03",
+        title: "Retirada del Falso Techo de Cañizo",
+        description:
+          "Retiramos los antiguos falsos techos de yeso, el cañizo deteriorado y los frisos de madera en las estancias superiores para sanear la cubierta y dejar al descubierto la viguería original.",
+        photos: [
+          {
+            src: "assets/images/octubre/16-inicio-retirada-canizo.jpg",
+            title: "Inicio de retirada del cañizo",
+            caption: "Primeras aperturas en el falso techo de yeso descubriendo el cañizo y los rastreles.",
+            category: "demolicion"
+          },
+          {
+            src: "assets/images/octubre/17-apertura-falso-techo-canizo.jpg",
+            title: "Apertura del falso techo y cañizo",
+            caption: "Avance del picado inicial del techo desde la escalera dejando vistas las vigas.",
+            category: "demolicion"
+          },
+          {
+            src: "assets/images/octubre/09-demolicion-falso-techo-canizo.jpg",
+            title: "Picado de falso techo y cañizo",
+            caption: "Eliminación del revestimiento antiguo descubriendo las vigas y el cañizo.",
+            category: "demolicion"
+          },
+          {
+            src: "assets/images/octubre/11-retirada-friso-techo.jpg",
+            title: "Retirada de friso y rastreles",
+            caption: "Desmontaje de paneles y listones en la estancia superior para saneamiento.",
+            category: "demolicion"
           }
         ]
       },
       {
         id: "electricidad",
-        tag: "Instalaciones · Hito 03",
+        tag: "Instalaciones · Hito 04",
         title: "Renovación de la Instalación Eléctrica",
         description:
-          "Arrancamos por la infraestructura clave de la vivienda: trazado de nuevo cableado, sustitución completa de protecciones y montaje del nuevo cuadro eléctrico con módulo inteligente Wi-Fi integrado.",
+          "Actualizamos la infraestructura eléctrica de la vivienda: trazado de nuevo cableado, sustitución completa de protecciones y montaje del nuevo cuadro eléctrico con módulo inteligente Wi-Fi integrado.",
         photos: [
           {
             src: "assets/images/octubre/07-electricidad-cableado.jpg",
@@ -108,84 +176,6 @@ window.MONTHS_DATA = [
             title: "Cuadro eléctrico cerrado",
             caption: "Acabado final del cuadro general con su carátula instalada.",
             category: "electricidad"
-          }
-        ]
-      },
-      {
-        id: "demolicion",
-        tag: "Estructura · Hito 04",
-        title: "Demolición de Cañizo y Falso Techo",
-        description:
-          "Retiramos los antiguos falsos techos de yeso, el cañizo deteriorado y los frisos de madera en las estancias superiores para sanear la cubierta y dejar al descubierto la viguería original.",
-        photos: [
-          {
-            src: "assets/images/octubre/09-demolicion-falso-techo-canizo.jpg",
-            title: "Picado de falso techo y cañizo",
-            caption: "Eliminación del revestimiento antiguo descubriendo las vigas y el cañizo.",
-            category: "demolicion"
-          },
-          {
-            src: "assets/images/octubre/11-retirada-friso-techo.jpg",
-            title: "Retirada de friso y rastreles",
-            caption: "Desmontaje de paneles y listones en la estancia superior para saneamiento.",
-            category: "demolicion"
-          },
-          {
-            src: "assets/images/octubre/16-inicio-retirada-canizo.jpg",
-            title: "Inicio de retirada del cañizo",
-            caption: "Primeras aperturas en el falso techo de yeso descubriendo el cañizo y los rastreles.",
-            category: "demolicion"
-          },
-          {
-            src: "assets/images/octubre/17-apertura-falso-techo-canizo.jpg",
-            title: "Apertura del falso techo y cañizo",
-            caption: "Avance del picado inicial del techo desde la escalera dejando vistas las vigas.",
-            category: "demolicion"
-          }
-        ]
-      },
-      {
-        id: "limpieza",
-        tag: "Puesta a Punto · Hito 05",
-        title: "Limpieza General y Despeje de la Casa",
-        description:
-          "Tras las primeras demoliciones, vaciamos escombros y limpiamos a fondo la galería superior de piedra vista y el patio de acceso, revelando la amplitud real y la luz natural de la vivienda.",
-        photos: [
-          {
-            src: "assets/images/octubre/04-galeria-piedra-limpia.jpg",
-            title: "Galería de piedra despejada",
-            caption: "Muros de mampostería vistos, suelo limpio y techo de bovedilla cerámica.",
-            category: "limpieza"
-          },
-          {
-            src: "assets/images/octubre/10-patio-y-galeria-despejada.jpg",
-            title: "Patio y galería iluminados",
-            caption: "Vista desde la escalera exterior tras la retirada de lonas y limpieza general.",
-            category: "limpieza"
-          },
-          {
-            src: "assets/images/octubre/15-sacos-tableros-friso.jpg",
-            title: "Sacos con tableros y frisos",
-            caption: "Clasificación en sacos de los antiguos paneles de madera desmontados.",
-            category: "limpieza"
-          },
-          {
-            src: "assets/images/octubre/18-pasillo-sacos-maderas.jpg",
-            title: "Pasillo de sacos de madera y restos",
-            caption: "Sacos alineados a lo largo del pasillo listos para su evacuación.",
-            category: "limpieza"
-          },
-          {
-            src: "assets/images/octubre/19-sacos-escombro-pasillo.jpg",
-            title: "Sacos de escombro hacia el patio",
-            caption: "Acumulación de sacos de escombro y aislantes junto a la salida al patio.",
-            category: "limpieza"
-          },
-          {
-            src: "assets/images/octubre/14-furgoneta-retirada-escombros.jpg",
-            title: "Furgoneta para retirada de escombros",
-            caption: "Furgoneta en el acceso exterior para transportar los primeros sacos de obra.",
-            category: "limpieza"
           }
         ]
       }
