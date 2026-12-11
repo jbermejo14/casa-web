@@ -32,6 +32,12 @@ window.MONTHS_DATA = [
           "El 2 de octubre de 2026 se formaliza la compra de la vivienda en Calle La Virgen, 11. Con las llaves en la mano, realizamos la primera inspección de la estructura tradicional, el patio de piedra y los espacios interiores antes de iniciar la transformación.",
         photos: [
           {
+            src: "assets/images/fachada-antes.jpg",
+            title: "Estado inicial de la fachada principal",
+            caption: "Fachada de Calle La Virgen 11 antes del inicio de la rehabilitación.",
+            category: "inicio"
+          },
+          {
             src: "assets/images/octubre/02-firma-compra.jpg",
             title: "Firma de la compraventa",
             caption: "2 de octubre de 2026 · Formalización de la compra de la casa de Almudévar.",
@@ -123,6 +129,18 @@ window.MONTHS_DATA = [
             title: "Retirada de friso y rastreles",
             caption: "Desmontaje de paneles y listones en la estancia superior para saneamiento.",
             category: "demolicion"
+          },
+          {
+            src: "assets/images/octubre/16-inicio-retirada-canizo.jpg",
+            title: "Inicio de retirada del cañizo",
+            caption: "Primeras aperturas en el falso techo de yeso descubriendo el cañizo y los rastreles.",
+            category: "demolicion"
+          },
+          {
+            src: "assets/images/octubre/17-apertura-falso-techo-canizo.jpg",
+            title: "Apertura del falso techo y cañizo",
+            caption: "Avance del picado inicial del techo desde la escalera dejando vistas las vigas.",
+            category: "demolicion"
           }
         ]
       },
@@ -143,6 +161,30 @@ window.MONTHS_DATA = [
             src: "assets/images/octubre/10-patio-y-galeria-despejada.jpg",
             title: "Patio y galería iluminados",
             caption: "Vista desde la escalera exterior tras la retirada de lonas y limpieza general.",
+            category: "limpieza"
+          },
+          {
+            src: "assets/images/octubre/15-sacos-tableros-friso.jpg",
+            title: "Sacos con tableros y frisos",
+            caption: "Clasificación en sacos de los antiguos paneles de madera desmontados.",
+            category: "limpieza"
+          },
+          {
+            src: "assets/images/octubre/18-pasillo-sacos-maderas.jpg",
+            title: "Pasillo de sacos de madera y restos",
+            caption: "Sacos alineados a lo largo del pasillo listos para su evacuación.",
+            category: "limpieza"
+          },
+          {
+            src: "assets/images/octubre/19-sacos-escombro-pasillo.jpg",
+            title: "Sacos de escombro hacia el patio",
+            caption: "Acumulación de sacos de escombro y aislantes junto a la salida al patio.",
+            category: "limpieza"
+          },
+          {
+            src: "assets/images/octubre/14-furgoneta-retirada-escombros.jpg",
+            title: "Furgoneta para retirada de escombros",
+            caption: "Furgoneta en el acceso exterior para transportar los primeros sacos de obra.",
             category: "limpieza"
           }
         ]
@@ -320,12 +362,13 @@ window.MONTHS_DATA = [
     label: "Diciembre 2026",
     status: "Completado · Mes 03",
     summary:
-      "Tercer mes de rehabilitación con actuaciones clave en la estructura: demolición de la planta del sótano y retirada de vigas del falso techo, mejora de la escalera provisional para acceder cómodamente al garaje e incorporación de hormigonera propia.",
+      "Tercer mes de rehabilitación con actuaciones clave en la estructura: demolición de la planta del sótano y retirada de vigas del falso techo, apuntalamiento de refuerzo en viguería, mejora de la escalera provisional para acceder cómodamente al garaje e incorporación de hormigonera propia.",
     categories: [
       { id: "all", label: "Todas" },
       { id: "sotano", label: "Sótano y Vigas" },
       { id: "escalera-garaje", label: "Escalera Garaje" },
-      { id: "hormigonera", label: "Hormigonera" }
+      { id: "hormigonera", label: "Hormigonera" },
+      { id: "apuntalamiento", label: "Apuntalamiento" }
     ],
     chapters: [
       {
@@ -376,6 +419,12 @@ window.MONTHS_DATA = [
             title: "Vigas limpias desde abajo",
             caption: "Vista inferior de la viguería de madera ya despejada bajo la bovedilla.",
             category: "sotano"
+          },
+          {
+            src: "assets/images/diciembre/11-sotano-escombros-muros-piedra.jpg",
+            title: "Escombros en el sótano de piedra",
+            caption: "Vista interior del sótano entre muros de piedra con los escombros de la demolición del forjado.",
+            category: "sotano"
           }
         ]
       },
@@ -412,6 +461,21 @@ window.MONTHS_DATA = [
             title: "Estrenando la hormigonera",
             caption: "Nueva hormigonera lista en el garaje junto al cemento para las próximas fases.",
             category: "hormigonera"
+          }
+        ]
+      },
+      {
+        id: "apuntalamiento",
+        tag: "Estructura · Hito 04",
+        title: "Apuntalamiento de Forjado y Vigas",
+        description:
+          "Aseguramos la estructura de la planta superior mediante puntales metálicos telescópicos y sopanda de madera bajo las vigas vistas para trabajar con total seguridad.",
+        photos: [
+          {
+            src: "assets/images/diciembre/12-apuntalamiento-vigas-techo.jpg",
+            title: "Apuntalamiento interior con puntales",
+            caption: "Puntales metálicos y tablón de reparto sosteniendo las vigas del techo en la estancia superior.",
+            category: "apuntalamiento"
           }
         ]
       }
