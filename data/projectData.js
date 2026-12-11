@@ -288,6 +288,12 @@ window.MONTHS_DATA = [
             category: "escalera"
           },
           {
+            src: "assets/images/noviembre/21-estreno-martillo-demoledor.jpg",
+            title: "Estreno del martillo demoledor",
+            caption: "Preparados con el nuevo martillo demoledor eléctrico para abrir el forjado.",
+            category: "escalera"
+          },
+          {
             src: "assets/images/noviembre/10-apertura-forjado-inferior.jpg",
             title: "Vista inferior del forjado",
             caption: "Inicio de la perforación de la bovedilla cerámica desde el patio.",
