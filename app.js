@@ -242,6 +242,27 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "ArrowRight") stepLightbox(1);
 });
 
+let touchStartX = 0;
+lightboxEl.addEventListener(
+  "touchstart",
+  (e) => {
+    touchStartX = e.changedTouches[0].clientX;
+  },
+  { passive: true }
+);
+
+lightboxEl.addEventListener(
+  "touchend",
+  (e) => {
+    if (!lightboxEl.classList.contains("open")) return;
+    const deltaX = e.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(deltaX) > 45) {
+      stepLightbox(deltaX < 0 ? 1 : -1);
+    }
+  },
+  { passive: true }
+);
+
 function renderAll() {
   renderMonthTabs();
   renderTimeline();
