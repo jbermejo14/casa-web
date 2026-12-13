@@ -663,6 +663,153 @@ img {
   border-top: 1px solid var(--border);
 }
 
+/* Almudévar Section */
+.almudevar-section {
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+}
+
+.almudevar-intro-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 3rem;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.almudevar-copy .lead {
+  font-size: 1.08rem;
+  color: var(--ink);
+  margin: 1.1rem 0 0.9rem;
+}
+
+.almudevar-copy p {
+  color: var(--ink-muted);
+  margin: 0 0 1rem;
+}
+
+.almudevar-facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.fact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.fact-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.fact-item strong {
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+
+.almudevar-hero-card {
+  margin: 0;
+  background: var(--surface);
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.almudevar-hero-card:hover {
+  transform: translateY(-3px);
+}
+
+.almudevar-hero-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.almudevar-hero-card figcaption {
+  padding: 0.75rem 0.25rem 0.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.almudevar-hero-card figcaption strong {
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+
+.almudevar-hero-card figcaption span {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+.almudevar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.almudevar-card {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.almudevar-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.almudevar-img-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.almudevar-img-wrap img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.almudevar-card:hover .almudevar-img-wrap img {
+  transform: scale(1.04);
+}
+
+.almudevar-card figcaption {
+  padding: 0.95rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.almudevar-card figcaption strong {
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+
+.almudevar-card figcaption span {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
 .roadmap-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -861,9 +1008,14 @@ img {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .dossier-grid {
+  .dossier-grid,
+  .almudevar-intro-grid {
     grid-template-columns: 1fr;
     gap: 2.25rem;
+  }
+
+  .almudevar-facts {
+    grid-template-columns: 1fr;
   }
 
   .header-inner {

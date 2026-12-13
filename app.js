@@ -271,5 +271,25 @@ function renderAll() {
   renderGalleryGrid();
 }
 
+function setupAlmudevarLightbox() {
+  const almudevarCards = Array.from(document.querySelectorAll(".almudevar-photo"));
+  if (!almudevarCards.length) return;
+
+  const almudevarPhotos = almudevarCards.map((card) => {
+    const img = card.querySelector("img");
+    return {
+      src: img.getAttribute("src"),
+      title: card.dataset.title || img.alt,
+      caption: card.dataset.caption || "",
+      chapterTag: card.dataset.tag || "Almudévar"
+    };
+  });
+
+  almudevarCards.forEach((card, idx) => {
+    card.addEventListener("click", () => openLightbox(almudevarPhotos, idx));
+  });
+}
+
 // Initialize
 renderAll();
+setupAlmudevarLightbox();
