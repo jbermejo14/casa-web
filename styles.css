@@ -657,13 +657,14 @@ img {
   position: absolute;
   top: 0.7rem;
   left: 0.7rem;
-  background: rgba(21, 20, 18, 0.78);
+  background: rgba(21, 20, 18, 0.84);
   color: #ffffff;
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.08em;
   padding: 0.3rem 0.6rem;
   border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
   backdrop-filter: blur(4px);
 }
 
@@ -1085,8 +1086,15 @@ img {
     font-size: 0.68rem;
   }
 
+  .main-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.45rem 0.85rem;
+  }
+
   .main-nav a {
-    font-size: 0.78rem;
+    font-size: 0.75rem;
+    white-space: nowrap;
   }
 
   .hero {
@@ -1161,12 +1169,10 @@ img {
 
   .month-tabs,
   .gallery-filters {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
+    flex-wrap: wrap;
+    overflow-x: visible;
     width: 100%;
-    padding-bottom: 0.25rem;
+    padding-bottom: 0;
   }
 
   .month-tabs::-webkit-scrollbar,
