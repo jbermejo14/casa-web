@@ -67,12 +67,6 @@ window.MONTHS_DATA = [
             category: "inicio"
           },
           {
-            src: "assets/images/octubre/14-fachada-principal-casa.jpg",
-            title: "Fachada principal de Calle La Virgen, 11",
-            caption: "Vista frontal completa de la vivienda en su estado original.",
-            category: "inicio"
-          },
-          {
             src: "assets/images/octubre/15-calle-la-virgen-perspectiva.jpg",
             title: "Perspectiva de Calle La Virgen",
             caption: "Entorno de la calle y acceso peatonal a la vivienda en Almudévar.",
