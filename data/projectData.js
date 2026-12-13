@@ -65,6 +65,24 @@ window.MONTHS_DATA = [
             title: "Barbacoa inaugural",
             caption: "Jornada de convivencia en el patio exterior entre muros de piedra.",
             category: "inicio"
+          },
+          {
+            src: "assets/images/octubre/14-fachada-principal-casa.jpg",
+            title: "Fachada principal de Calle La Virgen, 11",
+            caption: "Vista frontal completa de la vivienda en su estado original.",
+            category: "inicio"
+          },
+          {
+            src: "assets/images/octubre/15-calle-la-virgen-perspectiva.jpg",
+            title: "Perspectiva de Calle La Virgen",
+            caption: "Entorno de la calle y acceso peatonal a la vivienda en Almudévar.",
+            category: "inicio"
+          },
+          {
+            src: "assets/images/octubre/16-fachada-trasera-garaje-vistas.jpg",
+            title: "Acceso trasero, garaje y vistas",
+            caption: "Cubiertas tradicionales, entrada de garaje y panorámica sobre Almudévar.",
+            category: "inicio"
           }
         ]
       },
