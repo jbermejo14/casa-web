@@ -444,6 +444,24 @@ window.MONTHS_DATA = [
             title: "Escombros en el sótano de piedra",
             caption: "Vista interior del sótano entre muros de piedra con los escombros de la demolición del forjado.",
             category: "sotano"
+          },
+          {
+            src: "assets/images/diciembre/15-sotano-vigas-cortadas-fondo.jpg",
+            title: "Corte y retirada de vigas del sótano",
+            caption: "Vigas cortadas entre los muros de piedra dejando despejado todo el volumen del sótano.",
+            category: "sotano"
+          },
+          {
+            src: "assets/images/diciembre/16-sotano-vigas-cortadas-patio.jpg",
+            title: "Vista hacia el patio tras retirar vigas",
+            caption: "Sótano abierto hacia la escalera provisional una vez cortadas las vigas transversales.",
+            category: "sotano"
+          },
+          {
+            src: "assets/images/diciembre/17-vigas-madera-apiladas.jpg",
+            title: "Vigas de madera retiradas y apiladas",
+            caption: "Acopio ordenado de las vigas de madera extraídas del forjado del sótano.",
+            category: "sotano"
           }
         ]
       },
