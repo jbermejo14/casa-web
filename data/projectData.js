@@ -380,7 +380,8 @@ window.MONTHS_DATA = [
       { id: "sotano", label: "Sótano y Vigas" },
       { id: "escalera-garaje", label: "Escalera Garaje" },
       { id: "hormigonera", label: "Hormigonera" },
-      { id: "apuntalamiento", label: "Apuntalamiento" }
+      { id: "apuntalamiento", label: "Apuntalamiento" },
+      { id: "cocina", label: "Futura Cocina" }
     ],
     chapters: [
       {
@@ -494,6 +495,39 @@ window.MONTHS_DATA = [
             title: "Apuntalamiento interior con puntales",
             caption: "Puntales metálicos y tablón de reparto sosteniendo las vigas del techo en la estancia superior.",
             category: "apuntalamiento"
+          }
+        ]
+      },
+      {
+        id: "futura-cocina",
+        tag: "Distribución · Hito 05",
+        title: "Demolición de Tabiques de la Futura Cocina",
+        description:
+          "Tiramos los antiguos tabiques de ladrillo que dividían la planta baja para abrir el espacio de la futura cocina, integrándola con el pasillo y dejando la zona limpia y despejada.",
+        photos: [
+          {
+            src: "assets/images/diciembre/11-cocina-inicio-derribo-tabique.jpg",
+            title: "Inicio del derribo del tabique",
+            caption: "Demolición del tabique divisorio junto al pasillo con replanteo previo.",
+            category: "cocina"
+          },
+          {
+            src: "assets/images/diciembre/12-cocina-escombros-tabique.jpg",
+            title: "Tabique derribado",
+            caption: "Ladrillo hueco retirado del hueco antes de ensacar el escombro.",
+            category: "cocina"
+          },
+          {
+            src: "assets/images/diciembre/13-cocina-espacio-abierto-sacos.jpg",
+            title: "Espacio abierto y ensacado",
+            caption: "Vista completa de la futura cocina con los sacos listos para retirar.",
+            category: "cocina"
+          },
+          {
+            src: "assets/images/diciembre/14-cocina-despejada.jpg",
+            title: "Futura cocina despejada",
+            caption: "Zona barrida y abierta hacia el pasillo y el patio exterior.",
+            category: "cocina"
           }
         ]
       }
